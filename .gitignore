@@ -1,0 +1,23 @@
+﻿# Android / Gradle
+.gradle/
+**/.gradle/
+build/
+**/build/
+GradleCacheVisionProject/
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+
+# Arquivos gerados
+*.apk
+*.aab
+*.log
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Sistema
+.DS_Store
+Thumbs.db
